@@ -1,0 +1,51 @@
+---
+title: 'Design engineering, and the part Vercel left room for'
+publishedAt: '2026-12-07'
+summary: 'Vercel’s essay on design engineering describes the job I already do. Here is where my version lines up, and the one piece I had to add.'
+---
+
+<Margin label="The essay">
+  [Design Engineering at Vercel ↗](https://vercel.com/blog/design-engineering-at-vercel), by Glenn Hitchcock, Henry Heffernan, John Phamous, Rauno Freiberg and Yasmin Pessoa. March 2024.
+</Margin>
+
+I never had a clean answer for what I do. Designer who codes, developer who cares about pixels, neither quite fits. Then I read Vercel's [essay on design engineering](https://vercel.com/blog/design-engineering-at-vercel), and most of my answer was already in it.
+
+Their short version: design engineers "blend aesthetic sensibility with technical skills." That is the job. A person who can understand a problem, then design it, build it and ship it without a handoff in the middle.
+
+## Pixels to production
+
+The essay is clear that looking good is only part of it. The list they care about is long and unglamorous: interactions with clear affordances, reusable components, page speed, behavior that holds across browsers, touch and pointer and keyboard, respect for user preferences, accessibility.
+
+That is the line I keep coming back to: pixels to production. A mockup that never survives contact with a real browser isn't finished, and neither is a build nobody looked at closely.
+
+## Where my version lines up
+
+The essay is nearly three years old and written before AI sat in every part of the workflow. Reading it now, the parts I'd keep are the same ones I already say about my own work.
+
+- **Taste narrows what AI widens.** AI is good at producing a lot of options fast. Choosing among them, and knowing why one is right, is still the work. The essay's authors say the team is about outcomes: "We care about the outcome, not the process/tool." Same idea.
+- **Motion that earns its place.** They list animation and keyboard and touch behavior as things to prototype in code, not describe in a file. I'd add the test I use: if the motion doesn't guide attention or add something, it goes.
+- **Production craft after the boilerplate.** Fast, accessible, maintainable. The boilerplate is the part I'm happy to hand off now, so the care lands where it counts.
+
+<PullQuote from="Vercel's design engineers">
+  There’s no fixed toolset for a Design Engineer.
+</PullQuote>
+
+That sentence gave me permission for the next part.
+
+## The piece I added
+
+The essay lists the skills a team like this has: Figma, production code, performance debugging, shaders, copywriting, Three.js, video editing. A fixed list is exactly what they say it isn't, so the list moves. Mine moved.
+
+I now build the tools I need to work with agents. When everything Claude Code was doing kept vanishing into scrollback, I built a dashboard for it: [Conan](https://conan.sh). It is a small harness around the agent so I can see context filling, which skills fired and what ran. I wrote about it in [Dashboard Confessional](/notes/building-conan).
+
+I think of that as agent harnessing, and I think it belongs on the list. It isn't a separate job. It is the same instinct: if the tool I want doesn't exist, and I can see what it should feel like, I build it.
+
+## What I'm taking from it
+
+A few things, held loosely:
+
+- Own the problem from sketch to shipped. The handoffs are where quality leaks out.
+- Skip the process arguments. Pick whatever tool gets the outcome.
+- Treat the harness as part of the craft. How you work with the agent decides how good the work gets.
+
+The authors also say what they ship is "never in a perfect state." I find that reassuring. Care is a direction, not a finish line.
