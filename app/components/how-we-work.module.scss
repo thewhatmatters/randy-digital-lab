@@ -1,0 +1,38 @@
+// "How we work now" diagram — same figure register as sagan-loop.module.scss:
+// fills the reading measure, inherits ink from the site tokens.
+
+.figure {
+  margin: 2.5rem 0;
+  color: var(--color-fg);
+  max-width: var(--reading-measure, 40rem);
+
+  :global(.hww-svg) {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+}
+
+.tall {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .wide {
+    display: none;
+  }
+
+  .tall {
+    display: block;
+    max-width: 30rem;
+    margin-inline: auto;
+  }
+}
+
+.caption {
+  margin-top: 0.75rem;
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  color: var(--muted);
+  text-wrap: pretty;
+}
