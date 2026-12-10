@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 760" width="480" height="760" role="img" aria-labelledby="hww-t hww-d">
+<title id="hww-t">How we work now</title>
+<desc id="hww-d">Randy, on his phone or laptop, talks to Claude Duet. Duet hands the work to the Chief of Staff on a Mac mini, the development machine. There, in Orca, the Chief of Staff runs a team of Claude bots: Researcher, Lead Engineer, Product Designer, Motion Designer, QA, Data Specialist and X Scout, plus routines on a schedule. The team builds internal tools as Claude artifacts, such as the CRM, which Randy opens. Anything sent as Randy goes to an approvals queue and waits for his yes before it goes out.</desc>
+<style>
+svg{--ink:#111111;--mute:#737373;--acc:#e5484d}
+@media (prefers-color-scheme:dark){svg{--ink:#ededed;--mute:#a3a3a3;--acc:#ff6369}}
+.l{fill:none;stroke:var(--color-fg,var(--ink));stroke-linecap:round;stroke-linejoin:round}
+.d{fill:var(--color-fg,var(--ink));stroke:none}
+.ac{fill:none;stroke:var(--color-accent,var(--acc));stroke-linecap:round;stroke-linejoin:round}
+text{font-family:var(--font-mono,"Geist Mono"),"Geist Mono",ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.04em;fill:var(--color-fg,var(--ink));font-size:14px}
+.s{fill:var(--color-muted,var(--mute));font-size:12px}
+.n{fill:var(--color-accent,var(--acc))}
+</style>
+<defs>
+<path id="hww-a" d="M-8 -3.2 L0 0 L-8 3.2" class="l" stroke-width="1"/>
+<g id="hww-st">
+<circle r="13" class="l" stroke-width="1"/>
+<circle r="8.5" class="l" stroke-width=".6" opacity=".7"/>
+<circle r="1.4" class="d"/>
+</g>
+</defs>
+
+<!-- 1 · Randy: phone + laptop -->
+<g class="l" stroke-width="1">
+<rect x="192" y="26" width="22" height="38" rx="3.5"/>
+<line x1="200" y1="30.5" x2="206" y2="30.5" stroke-width=".8"/>
+<rect x="226" y="32" width="50" height="30" rx="2"/>
+<path d="M218 66 H284 L281 69.5 H221 Z"/>
+</g>
+<text x="240" y="92" text-anchor="middle">RANDY</text>
+<text x="240" y="109" text-anchor="middle" class="s">PHONE · LAPTOP</text>
+
+<!-- Randy ↔ Duet -->
+<line x1="240" y1="122" x2="240" y2="166" class="l" stroke-width="1"/>
+<use href="#hww-a" transform="translate(240,166) rotate(90)"/>
+<use href="#hww-a" transform="translate(240,122) rotate(-90)"/>
+<text x="252" y="148" class="s">ASKS · DECIDES</text>
+
+<!-- 2 · Claude Duet -->
+<use href="#hww-st" transform="translate(240,184)"/>
+<text x="264" y="180">CLAUDE DUET</text>
+<text x="264" y="197" class="s">THE CONVERSATION</text>
+
+<!-- Duet → Chief of Staff -->
+<line x1="240" y1="198" x2="240" y2="304" class="l" stroke-width="1"/>
+<use href="#hww-a" transform="translate(240,304) rotate(90)"/>
+<text x="252" y="232" class="s">HANDS OFF</text>
+
+<!-- 3 · Mac mini frame -->
+<g class="l" stroke-width="1">
+<rect x="32" y="252" width="416" height="250" rx="6"/>
+</g>
+<g class="l" stroke-width=".8" opacity=".55">
+<line x1="24" y1="252" x2="30" y2="252"/><line x1="32" y1="244" x2="32" y2="250"/>
+<line x1="450" y1="252" x2="456" y2="252"/><line x1="448" y1="244" x2="448" y2="250"/>
+<line x1="24" y1="502" x2="30" y2="502"/><line x1="32" y1="504" x2="32" y2="510"/>
+<line x1="450" y1="502" x2="456" y2="502"/><line x1="448" y1="504" x2="448" y2="510"/>
+</g>
+<text x="48" y="276" class="s">MAC MINI · DEV MACHINE</text>
+<text x="432" y="276" text-anchor="end" class="s">ORCA</text>
+<line x1="32" y1="288" x2="228" y2="288" class="l" stroke-width=".6" opacity=".35"/>
+<line x1="252" y1="288" x2="448" y2="288" class="l" stroke-width=".6" opacity=".35"/>
+
+<!-- Chief of Staff -->
+<use href="#hww-st" transform="translate(240,320)"/>
+<text x="264" y="316">CHIEF OF STAFF</text>
+<text x="264" y="333" class="s">RUNS THE TEAM</text>
+
+<!-- bus to the team -->
+<g class="l" stroke-width=".9">
+<line x1="240" y1="333" x2="240" y2="356"/>
+<line x1="52" y1="356" x2="256" y2="356"/>
+<line x1="52" y1="356" x2="52" y2="458"/>
+<line x1="256" y1="356" x2="256" y2="458"/>
+</g>
+<text x="48" y="347" class="s">A TEAM OF CLAUDE BOTS</text>
+
+<!-- roster: left column -->
+<g class="l" stroke-width=".9">
+<line x1="52" y1="380" x2="64" y2="380"/><line x1="52" y1="406" x2="64" y2="406"/>
+<line x1="52" y1="432" x2="64" y2="432"/><line x1="52" y1="458" x2="64" y2="458"/>
+<line x1="256" y1="380" x2="268" y2="380"/><line x1="256" y1="406" x2="268" y2="406"/>
+<line x1="256" y1="432" x2="268" y2="432"/><line x1="256" y1="458" x2="268" y2="458"/>
+</g>
+<g class="d">
+<circle cx="66" cy="380" r="1.8"/><circle cx="66" cy="406" r="1.8"/><circle cx="66" cy="432" r="1.8"/><circle cx="66" cy="458" r="1.8"/>
+<circle cx="270" cy="380" r="1.8"/><circle cx="270" cy="406" r="1.8"/><circle cx="270" cy="432" r="1.8"/>
+</g>
+<text x="76" y="385" class="s n">01</text><text x="102" y="385">RESEARCHER</text>
+<text x="76" y="411" class="s n">02</text><text x="102" y="411">LEAD ENGINEER</text>
+<text x="76" y="437" class="s n">03</text><text x="102" y="437">PRODUCT DESIGNER</text>
+<text x="76" y="463" class="s n">04</text><text x="102" y="463">MOTION DESIGNER</text>
+<text x="280" y="385" class="s n">05</text><text x="306" y="385">QA</text>
+<text x="280" y="411" class="s n">06</text><text x="306" y="411">DATA SPECIALIST</text>
+<text x="280" y="437" class="s n">07</text><text x="306" y="437">X SCOUT</text>
+
+<!-- routines: a small dial -->
+<g class="l" stroke-width=".9">
+<circle cx="278" cy="458" r="8"/>
+<line x1="278" y1="458" x2="278" y2="453"/>
+<line x1="278" y1="458" x2="282" y2="460"/>
+</g>
+<text x="306" y="463">ROUTINES</text>
+<text x="306" y="480" class="s">ON A SCHEDULE</text>
+
+<!-- out of the Mac mini -->
+<line x1="120" y1="502" x2="120" y2="552" class="l" stroke-width="1"/>
+<use href="#hww-a" transform="translate(120,552) rotate(90)"/>
+<text x="132" y="532" class="s">BUILDS</text>
+<line x1="360" y1="502" x2="360" y2="552" class="l" stroke-width="1"/>
+<use href="#hww-a" transform="translate(360,552) rotate(90)"/>
+<text x="348" y="532" text-anchor="end" class="s">SENT AS RANDY</text>
+
+<!-- 4 · Internal tools: an artifact window (the CRM) -->
+<g class="l" stroke-width="1">
+<rect x="84" y="560" width="72" height="50" rx="3"/>
+<line x1="84" y1="570" x2="156" y2="570" stroke-width=".7"/>
+</g>
+<g class="d" opacity=".7"><circle cx="90" cy="565" r="1.3"/><circle cx="95" cy="565" r="1.3"/><circle cx="100" cy="565" r="1.3"/></g>
+<g class="l" stroke-width=".6" opacity=".6">
+<line x1="92" y1="580" x2="148" y2="580"/><line x1="92" y1="589" x2="148" y2="589"/>
+<line x1="92" y1="598" x2="148" y2="598"/><line x1="112" y1="575" x2="112" y2="603"/>
+</g>
+<text x="120" y="634" text-anchor="middle">INTERNAL TOOLS</text>
+<text x="120" y="651" text-anchor="middle" class="s">CLAUDE ARTIFACTS</text>
+<text x="120" y="667" text-anchor="middle" class="s">E.G. THE CRM</text>
+
+<!-- 5 · Approvals queue: a stack of cards -->
+<g class="l" stroke-width="1">
+<path d="M336 566 V560 H400 V600 H394" stroke-width=".7" opacity=".5"/>
+<path d="M330 572 V566 H394 V606 H388" stroke-width=".8" opacity=".75"/>
+<rect x="324" y="572" width="64" height="40" rx="2.5"/>
+<line x1="334" y1="584" x2="370" y2="584" stroke-width=".7"/>
+<line x1="334" y1="593" x2="362" y2="593" stroke-width=".7" opacity=".6"/>
+</g>
+<path d="M370 599 L374 603 L381 594" class="ac" stroke-width="1.3"/>
+<text x="360" y="634" text-anchor="middle">APPROVALS QUEUE</text>
+<text x="360" y="651" text-anchor="middle" class="s">WAITS FOR MY YES</text>
+
+<!-- after the yes -->
+<line x1="360" y1="664" x2="360" y2="712" class="l" stroke-width="1"/>
+<use href="#hww-a" transform="translate(360,712) rotate(90)"/>
+<text x="360" y="736" text-anchor="middle">GOES OUT</text>
+<text x="348" y="694" text-anchor="end" class="s">AFTER THE YES</text>
+
+<!-- return paths to Randy -->
+<path d="M84 585 H12 V46 H186" class="l" stroke-width=".9" stroke-dasharray="3 5"/>
+<use href="#hww-a" transform="translate(186,46)"/>
+<text transform="translate(28,382) rotate(-90)" text-anchor="middle" class="s">I OPEN THEM</text>
+<path d="M400 580 H468 V46 H284" class="l" stroke-width=".9" stroke-dasharray="3 5"/>
+<use href="#hww-a" transform="translate(284,46) rotate(180)"/>
+<text transform="translate(454,382) rotate(90)" text-anchor="middle" class="s">ASKS ME FIRST</text>
+</svg>
